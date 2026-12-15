@@ -2,7 +2,7 @@
 
 | **Name:** |Vishal P | **Reg. No.:** | 26008149 |
 |---|---|---|---|
-| **Date:** | 27-11-08 | **Batch / Section:** | 26ODJ153 |
+| **Date:** | 27-11-26 | **Batch / Section:** | 26ODJ153 |
 
 ---
 
